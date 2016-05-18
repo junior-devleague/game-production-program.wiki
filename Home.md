@@ -4,7 +4,7 @@ Welcome to the GameProductionProgram wiki!
 
 This was the first day for Solo Play and the kids were just ready to work today. 
 
-Game Development
+**Game Development**
 Those who were participating in the game development track started with a bit of a review of how code works and how to set up everything on each of their machines. 
 
 Some of the basic concepts that I’d like them to remember from this week includes
@@ -29,7 +29,7 @@ https://github.com/aisis/GameProductionProgram
 For next week, I would like everyone to think about what kinds of games they would like to make by the end of the month.
 
 
-Game Music Composition 
+**Game Music Composition** 
 Tada! I added extra to cover what seemed a bit hazy today. Here are the slides to review over. 
 
  https://github.com/aisis/GameProductionProgram/blob/master/GameComposerDay1.pdf
