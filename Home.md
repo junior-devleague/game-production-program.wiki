@@ -1,5 +1,6 @@
 Welcome to the GameProductionProgram wiki!
-Week 1 of “Solo-Play”
+
+**# Week 1 of “Solo-Play”**
 
 This was the first day for Solo Play and the kids were just ready to work today. 
 
@@ -59,4 +60,33 @@ Fork it! https://github.com/aisis/GameProductionProgram (It will be active.)
 
 Tempo practice. 
 http://www.123metronome.com/
+
+
+**# Week 2 of "Solo-Play"**
+
+For students who would like to gain access to their class Github repository, the link is below.
+https://github.com/junior-devleague/GameProductionProgram
+
+**Game Development:**
+
+Week two started very strong with the development team working with learning more about building games with Phaser. Everyone was able to get their projects from the class Github repository and upload their own portion of the project. Github in case you didn’t know is essentially a social network for coders. There coders can upload their work to the cloud, collaborate with other coders and share different coding projects.
+
+The basic game that we game them as a template to learn from is a simple obstacle jump game. The students were all able to load their own assets and art for the game. One student created different levels of moving platforms to jump onto, another created an enemy character that fails the game on contact. Today was mostly exploring the possibilities of the game engine and figuring out how to break and un-break the game.
+
+Finally the developers and the composers worked together to put together a rough draft of their game design. This sets out the general scope of the game and how they would like the game to run, and how music will be a strong part of the game.
+
+By next week all of the students should think about how to build the original game they are collaborating on with their partners. Knowing what to make on a project is relatively simple, the real work is figuring out how.
+
+
+**Game Music Composition:**
+
+The second week covering the basis of communication via Github is where the culture of programming truly starts. The composers met with their developers and discussed about the scopes of the game they will design. Weekly content of activity, exercise and notes are shared https://github.com/junior-devleague/GameProductionProgram
+
+Wowzers, we went to the deep end of harmonics! Don’t fret. Practice, practice and practice. The activity of journaling impressive melodic voices and catchy rhythms is a necessary habit to develop and simultaneously process this journey. There is absolutely no requirement for the use of standard musical notation. Experimentation is absolutely encouraged.
+![]( http://media-cache-ak0.pinimg.com/736x/1c/83/bf/1c83bf9686c92527c99e0decc10a4c68.jpg)
+http://llllllll.co/t/experimental-music-notation-resources/149/6 Here is a link to more examples of expressive musical notations. Pattern-recognition can happen when the basic units are established. The arrangements are in unique forms of notes in steps and sequences. There is no break away from pitch and time.
+
+https://github.com/junior-devleague/GameProductionProgram/blob/master/GameMusicComposition/Week2/GameComposerwk2.pdf
+Understanding the variations of intervals between consonance and dissonance will drive the creation of your rhythms and melodies in this accelerated self-paced role as a creative developer. Sonic-PI practice! Keep exploring. Meanwhile, @aisis in Github if you have questions. In fact, keep an eye out on Github, because it will be active with content and updates. 
+
 
